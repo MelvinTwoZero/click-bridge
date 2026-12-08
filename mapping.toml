@@ -1,0 +1,17 @@
+# Click button -> OpenBikeControl button(s).
+# Values: OBC names or numbers (0x16). A list sends several IDs per press; [] disables a button.
+# OBC names: shift_up shift_down nav_up nav_down nav_left nav_right select back menu home
+#            steer_left steer_right camera_view emote ... (full list in clickbridge/obc.py)
+# MyWhoosh 5.7.0 accepts: 0x01-0x03, 0x10-0x19, 0x40 (it does not list emote 0x20).
+
+[buttons]
+shift_right = ["shift_up"]     # right pod shifter (+)
+shift_left  = ["shift_down"]   # left pod shifter (-)
+up          = ["nav_up"]
+down        = ["nav_down"]
+left        = ["steer_left"]
+right       = ["steer_right"]
+A           = ["select"]
+B           = ["back"]
+Y           = ["camera_view"]
+Z           = ["menu"]

@@ -1,0 +1,22 @@
+[project]
+name = "click-bridge"
+version = "0.1.0"
+description = "Zwift Click v2 -> MyWhoosh bridge over OpenBikeControl"
+requires-python = ">=3.12"
+dependencies = ["bleak>=1.0", "zeroconf>=0.130"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+click-bridge = "clickbridge.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["clickbridge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
